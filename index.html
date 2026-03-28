@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Kakoba College | Empowering Skills for the Future</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "secondary-container": "#959efd",
+                        "on-surface": "#191c1d",
+                        "primary-container": "#0056b3",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#653500",
+                        "surface-container": "#edeeef",
+                        "primary-fixed-dim": "#acc7ff",
+                        "primary-fixed": "#d7e2ff",
+                        "secondary-fixed": "#e0e0ff",
+                        "on-primary-fixed": "#001a40",
+                        "on-tertiary-fixed-variant": "#6d3a00",
+                        "surface-variant": "#e1e3e4",
+                        "tertiary-fixed-dim": "#ffb77a",
+                        "on-secondary-fixed": "#000767",
+                        "tertiary-fixed": "#ffdcc2",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#27308a",
+                        "background": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c2c6d4",
+                        "surface-tint": "#115cb9",
+                        "secondary-fixed-dim": "#bdc2ff",
+                        "on-secondary-fixed-variant": "#343d96",
+                        "outline": "#727784",
+                        "surface-bright": "#f8f9fa",
+                        "inverse-surface": "#2e3132",
+                        "on-primary-fixed-variant": "#004491",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#acc7ff",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#bbd0ff",
+                        "surface": "#f8f9fa",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#2e1500",
+                        "primary": "#003f87",
+                        "surface-container-low": "#f3f4f5",
+                        "tertiary-container": "#874900",
+                        "on-surface-variant": "#424752",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#4c56af",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-background": "#191c1d",
+                        "on-tertiary-container": "#ffc494"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "ambient": "0 24px 32px -12px rgba(0, 63, 135, 0.04)",
+                        "ambient-strong": "0 24px 48px -12px rgba(0, 63, 135, 0.12)",
+                        "glow-primary": "0 8px 16px rgba(0, 63, 135, 0.15)",
+                        "glow-tertiary": "0 8px 16px rgba(101, 53, 0, 0.20)",
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(0, 63, 135, 0.9) 0%, rgba(0, 86, 179, 0.7) 100%);
+        }
+        .text-tracking-negative {
+            letter-spacing: -0.02em;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            visibility: hidden;
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+            will-change: opacity, visibility;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: none;
+            visibility: visible;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed antialiased">
+    <!-- Navigation Shell -->
+    <header class="bg-surface/70 backdrop-blur-[20px] shadow-[0_4px_12px_rgba(0,63,135,0.02)] fixed w-full top-0 z-50">
+        <nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+            <a href="#" class="flex items-center gap-3">
+                <img src="./images/INSTITUTE LOGO.jpeg" alt="Kakoba College Logo" class="h-10 w-auto rounded object-contain" />
+                <span class="text-xl font-extrabold text-primary tracking-tight font-headline">Kakoba College</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#" class="text-primary border-b-2 border-primary pb-1 font-headline font-bold text-tracking-negative">Home</a>
+                <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors font-headline font-bold text-tracking-negative">About</a>
+                <a href="#courses" class="text-on-surface-variant hover:text-primary transition-colors font-headline font-bold text-tracking-negative">Courses</a>
+                <a href="#testimonials" class="text-on-surface-variant hover:text-primary transition-colors font-headline font-bold text-tracking-negative">Testimonials</a>
+                <a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors font-headline font-bold text-tracking-negative">Contact</a>
+            </div>
+            <button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-3 rounded-2xl font-headline font-bold text-tracking-negative transition-all active:scale-95 duration-150 hover:shadow-glow-primary">
+                Enroll Now
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-[72px]">
+        <!-- Hero Section -->
+        <section class="relative min-h-[85vh] flex items-center overflow-hidden fade-in-section is-visible">
+            <div class="absolute inset-0 z-0">
+                <img src="./images/images (7).jpeg" alt="Kakoba College Students" class="w-full h-full object-cover"/>
+                <div class="absolute inset-0 hero-gradient"></div>
+            </div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-tertiary/20 text-tertiary-fixed-dim font-label font-bold text-sm mb-6 backdrop-blur-md">
+                        Mbarara's Premier Technical Institute
+                    </span>
+                    <h1 class="text-5xl md:text-[3.5rem] font-headline font-extrabold text-white leading-tight mb-6 text-tracking-negative">
+                        Empowering Skills <br/><span class="text-primary-fixed">for the Future</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-blue-50 font-body mb-10 max-w-2xl leading-relaxed opacity-90">
+                        Join Kakoba College and gain hands-on technical skills in ICT, Software Development, and vocational arts. Your journey to professional excellence starts here.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-tertiary text-on-tertiary px-8 py-4 rounded-2xl font-headline font-bold text-[1rem] hover:shadow-glow-tertiary transition-all active:scale-95 border-none">
+                            Apply Now
+                        </button>
+                        <button class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-2xl font-headline font-bold text-[1rem] hover:bg-surface-container-highest/90 transition-all active:scale-95 border-none">
+                            View Courses
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-28 bg-surface fade-in-section">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-[3.5rem] font-headline font-bold text-on-surface mb-6 text-tracking-negative">Built for Excellence</h2>
+                        <p class="text-[1rem] text-on-surface-variant leading-relaxed mb-12">
+                            Providing high-quality technical education in Mbarara to foster innovation and practical skills. We bridge the gap between academic theory and industry reality.
+                        </p>
+                        <div class="space-y-8">
+                            <div class="flex gap-6 items-start">
+                                <div class="bg-primary-fixed p-4 rounded-2xl text-primary">
+                                    <span class="material-symbols-outlined text-3xl">school</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-headline font-bold text-on-surface mb-2">Expert Instructors</h4>
+                                    <p class="text-[1rem] text-on-surface-variant">Learn from industry veterans with years of practical experience in their respective fields.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6 items-start">
+                                <div class="bg-primary-fixed p-4 rounded-2xl text-primary">
+                                    <span class="material-symbols-outlined text-3xl">biotech</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-headline font-bold text-on-surface mb-2">Modern Labs</h4>
+                                    <p class="text-[1rem] text-on-surface-variant">Fully equipped computer suites and workshops designed for hands-on technical training.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6 items-start">
+                                <div class="bg-primary-fixed p-4 rounded-2xl text-primary">
+                                    <span class="material-symbols-outlined text-3xl">support_agent</span>
+                                </div>
+                                <div>
+                                    <h4 class="text-xl font-headline font-bold text-on-surface mb-2">Career Support</h4>
+                                    <p class="text-[1rem] text-on-surface-variant">Dedicated placement assistance and internship opportunities with our regional partners.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden aspect-square shadow-ambient-strong relative z-10 bg-surface-container-high">
+                            <img src="./images/images (8).jpeg" alt="Built for Excellence" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"/>
+                        </div>
+                        <div class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-8 rounded-3xl shadow-ambient max-w-xs hidden md:block z-20">
+                            <div class="text-5xl font-headline font-extrabold text-tertiary mb-2 text-tracking-negative">15+</div>
+                            <p class="text-[0.75rem] font-label font-bold text-on-surface-variant uppercase tracking-[0.1em]">Years of Academic Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="py-28 bg-surface-container-low fade-in-section">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-[3.5rem] font-headline font-bold text-on-surface mb-4 text-tracking-negative">Our Programs</h2>
+                    <p class="text-[1rem] text-on-surface-variant max-w-2xl mx-auto">Explore our specialized vocational and computer training tracks designed for the modern job market.</p>
+                </div>
+                <!-- Card Grid with CSS masonry/grid -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto">
+                    <!-- ICT Essentials -->
+                    <div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-[1.5rem] group shadow-[0_4px_12px_rgba(0,0,0,0.02)] hover:shadow-ambient hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="material-symbols-outlined text-primary text-4xl">computer</span>
+                                <div class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[0.75rem] font-label font-bold">Foundation</div>
+                            </div>
+                            <h3 class="text-2xl font-headline font-bold text-on-surface mb-4">ICT Essentials</h3>
+                            <p class="text-[1rem] text-on-surface-variant mb-8 flex-grow">Master the fundamental tools of the digital age, from office productivity to internet safety and digital literacy.</p>
+                            <a href="#" class="inline-flex items-center text-primary font-bold group-hover:text-primary-container transition-colors">
+                                Learn More <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Software Dev -->
+                    <div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-[1.5rem] group shadow-[0_4px_12px_rgba(0,0,0,0.02)] hover:shadow-ambient hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="material-symbols-outlined text-primary text-4xl">code</span>
+                                <div class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[0.75rem] font-label font-bold">Advanced</div>
+                            </div>
+                            <h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Software Development</h3>
+                            <p class="text-[1rem] text-on-surface-variant mb-8 flex-grow">Build web and mobile applications using modern frameworks and programming languages.</p>
+                            <a href="#" class="inline-flex items-center text-primary font-bold group-hover:text-primary-container transition-colors">
+                                Learn More <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Network Engineering -->
+                    <div class="md:col-span-4 bg-surface-container-lowest p-8 rounded-[1.5rem] group shadow-[0_4px_12px_rgba(0,0,0,0.02)] hover:shadow-ambient hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="material-symbols-outlined text-primary text-4xl">dns</span>
+                                <div class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[0.75rem] font-label font-bold">Specialized</div>
+                            </div>
+                            <h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Network Engineering</h3>
+                            <p class="text-[1rem] text-on-surface-variant mb-8 flex-grow">Design, implement, and manage secure network infrastructures for businesses.</p>
+                            <a href="#" class="inline-flex items-center text-primary font-bold group-hover:text-primary-container transition-colors">
+                                Learn More <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Vocational Skills -->
+                    <div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-[1.5rem] group shadow-[0_4px_12px_rgba(0,0,0,0.02)] hover:shadow-ambient hover:-translate-y-1 transition-all duration-300">
+                        <div class="flex flex-col h-full">
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="material-symbols-outlined text-primary text-4xl">build</span>
+                                <div class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[0.75rem] font-label font-bold">Hands-On</div>
+                            </div>
+                            <h3 class="text-2xl font-headline font-bold text-on-surface mb-4">Vocational Skills</h3>
+                            <p class="text-[1rem] text-on-surface-variant mb-8 flex-grow">Practical craftsmanship and technical trades tailored to meet the growing economic demands of Uganda.</p>
+                            <a href="#" class="inline-flex items-center text-primary font-bold group-hover:text-primary-container transition-colors">
+                                Learn More <span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="py-28 bg-surface fade-in-section">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <!-- Using inverse surface for Figure-Ground Depth -->
+                <div class="bg-inverse-surface rounded-[2rem] p-12 md:p-20 text-white relative overflow-hidden shadow-ambient-strong">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full filter blur-[80px] opacity-20 transform translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+
+                    <div class="grid md:grid-cols-3 gap-12 relative z-10">
+                        <div class="text-center md:text-left">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/10 border border-outline-variant/15 mb-6 text-primary-fixed">
+                                <span class="material-symbols-outlined text-3xl">payments</span>
+                            </div>
+                            <h4 class="text-2xl font-headline font-bold mb-4">Affordable Fees</h4>
+                            <p class="text-blue-100/80 text-[1rem] font-body">Quality education should be accessible. We offer flexible payment plans for all students.</p>
+                        </div>
+                        <div class="text-center md:text-left">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/10 border border-outline-variant/15 mb-6 text-primary-fixed">
+                                <span class="material-symbols-outlined text-3xl">verified</span>
+                            </div>
+                            <h4 class="text-2xl font-headline font-bold mb-4">Certified Trainers</h4>
+                            <p class="text-blue-100/80 text-[1rem] font-body">Our curriculum is taught by certified professionals recognized by national education bodies.</p>
+                        </div>
+                        <div class="text-center md:text-left">
+                            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-white/10 border border-outline-variant/15 mb-6 text-primary-fixed">
+                                <span class="material-symbols-outlined text-3xl">psychology</span>
+                            </div>
+                            <h4 class="text-2xl font-headline font-bold mb-4">Practical Training</h4>
+                            <p class="text-blue-100/80 text-[1rem] font-body">70% of our curriculum is dedicated to lab-based projects and real-world scenarios.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="py-28 bg-surface fade-in-section">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <h2 class="text-4xl md:text-[3.5rem] font-headline font-bold text-center text-on-surface mb-16 text-tracking-negative">What Our Students Say</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-surface-container-lowest p-10 rounded-3xl border border-outline-variant/15 hover:shadow-ambient hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex gap-1 text-tertiary mb-6">
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                        </div>
+                        <p class="text-on-surface text-[1rem] italic mb-8 flex-grow">"The hands-on approach at Kakoba changed my career path. I went from having zero tech skills to building my first website in months."</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/15">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD9t2JdGKbrsv35mApqTUeopRej-MJn-zD8GRp-ehQQGlXqPcpdTSmLOSqRneXIlgEflgeZrV0Nhmnbk9JAZJ3zCTIkgCNgztLhlwYS7GUKT3DT_0mJCV63Kzq0z7Qe1j6Hp3DI7Temoib12yHnn0mSpU3ffv6F50vT1UbRdIf5OhVBNcNe6c7SeghzFjjMPQS-8QYxd5ALvSxPaMUNMKo0PJJxp-kxbM8TNXiVK0JZMdwXrRAnAnSFI-NivHKYyDWI_WRr5eV_1I" alt="Brian Musoke" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h5 class="font-headline font-bold text-on-surface">Brian Musoke</h5>
+                                <p class="text-[0.75rem] font-label text-on-surface-variant">Software Dev Alumni</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-surface-container-lowest p-10 rounded-3xl border border-outline-variant/15 hover:shadow-ambient hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex gap-1 text-tertiary mb-6">
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                        </div>
+                        <p class="text-on-surface text-[1rem] italic mb-8 flex-grow">"I appreciated the flexible evening classes. As a working professional, the vocational program helped me gain specialized certification."</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/15">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-ZQDYRMbKIZfovWo4gd0lEjQhPticzYrYURjJqmn-9mDZJCjoWtGLqSYT9zujByvjvg4UaUOT8PEpIKJuvH4L-atjPqnV9XLlosEjpS4i7GqRHhb0SNLT-eBfrgjnbx1ghzt7TrMpPdPik_qHsxzo4NvrVWVHrP56DGcesEpAh5rJQ-lmjIoHt4xteKTaoiK4eTOh9z4qcds9Y7TyaGXZpjb-Xf5vMdzGPm5mWtGdV6AolsWGSunEgd4WSY57BJXKNx2cIj4HDCs" alt="Sarah Atukunda" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h5 class="font-headline font-bold text-on-surface">Sarah Atukunda</h5>
+                                <p class="text-[0.75rem] font-label text-on-surface-variant">ICT Graduate</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="bg-surface-container-lowest p-10 rounded-3xl border border-outline-variant/15 hover:shadow-ambient hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="flex gap-1 text-tertiary mb-6">
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                            <span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+                        </div>
+                        <p class="text-on-surface text-[1rem] italic mb-8 flex-grow">"The networking labs are world-class. The instructors truly care about your understanding and success."</p>
+                        <div class="flex items-center gap-4 mt-auto">
+                            <div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant/15">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCETZmaQSIEpMz3UxCy9pNP6VRWIPkhauviKYmI8LEcCz1FIPgLkcfw3E-PuSs9Cm1AUA3GO_7sNQjA0ke2IXalTZ1z6ueNRGiO79UZvWq_cbtd5gKdYUy3C-t3tTSEhI0jOMtGClmkDhyaZNl8MJI72xBlN4UKg1Wxr4f6-I6CmMNDrlPsxrTDEOLn118wVGSC5RmN2Bajhp6wXPTjrmfM97067zJLTb6krDjv2IwDEqh9VjEiI5eK9e9r68qBJWF8vcO2fcbnbHs" alt="James Kigozi" class="w-full h-full object-cover">
+                            </div>
+                            <div>
+                                <h5 class="font-headline font-bold text-on-surface">James Kigozi</h5>
+                                <p class="text-[0.75rem] font-label text-on-surface-variant">Networking Student</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="py-28 bg-surface fade-in-section">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <!-- Banner gradient over surface-container-lowest or high to create depth. Using CTA gradient -->
+                <div class="relative bg-gradient-to-br from-primary to-primary-container rounded-[2rem] p-12 md:p-24 overflow-hidden text-center shadow-[0_24px_48px_-12px_rgba(0,63,135,0.25)]">
+                    <!-- Subtle background texture -->
+                    <div class="absolute inset-0 opacity-[0.03]">
+                        <svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 100 100">
+                            <pattern id="gridLarge" width="20" height="20" patternUnits="userSpaceOnUse">
+                                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="white" stroke-width="1"></path>
+                            </pattern>
+                            <rect width="100" height="100" fill="url(#gridLarge)"></rect>
+                        </svg>
+                    </div>
+                    
+                    <div class="relative z-10 max-w-3xl mx-auto">
+                        <h2 class="text-4xl md:text-[3.5rem] font-headline font-extrabold text-white mb-6 leading-tight text-tracking-negative">Ready to Start Your Journey?</h2>
+                        <p class="text-primary-fixed text-[1rem] mb-10 mx-auto opacity-90">Registration is currently open for the upcoming intake. Secure your spot in our technical programs and step into the future.</p>
+                        <!-- Tertiary button: Urgent action, #653500 background -->
+                        <button class="bg-tertiary text-on-tertiary px-10 py-5 rounded-2xl font-headline font-bold text-[1rem] hover:shadow-[0_12px_24px_rgba(101,53,0,0.4)] transition-transform active:scale-95 shadow-ambient border-none">
+                            Enroll Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-surface-container-high py-16 px-6 border-t border-outline-variant/15 mt-10">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+            <!-- Brand Column -->
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-3 mb-6">
+                    <!-- Logo in footer without color tint -->
+                    <img src="./images/INSTITUTE LOGO.jpeg" alt="Kakoba College Logo" class="h-10 w-auto rounded object-contain mix-blend-multiply" />
+                    <div class="text-[1.25rem] font-bold text-on-surface tracking-tight font-headline">Kakoba College</div>
+                </div>
+                <p class="text-on-surface-variant text-[1rem] leading-relaxed font-body">
+                    A leading center for technical innovation and vocational excellence in Western Uganda.
+                </p>
+            </div>
+            <!-- Contact column -->
+            <div>
+                <h6 class="font-headline font-bold text-on-surface mb-6">Contact Us</h6>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-on-surface-variant text-[1rem] font-body">
+                        <span class="material-symbols-outlined text-primary-container text-[1.25rem]">location_on</span>
+                        Mbarara, Uganda
+                    </li>
+                    <li class="flex items-center gap-3 text-on-surface-variant text-[1rem] font-body">
+                        <span class="material-symbols-outlined text-primary-container text-[1.25rem]">call</span>
+                        +256 123 456789
+                    </li>
+                    <li class="flex items-center gap-3 text-on-surface-variant text-[1rem] font-body">
+                        <span class="material-symbols-outlined text-primary-container text-[1.25rem]">mail</span>
+                        info@kakoba.ac.ug
+                    </li>
+                </ul>
+            </div>
+            <!-- Links Column -->
+            <div>
+                <h6 class="font-headline font-bold text-on-surface mb-6">Quick Links</h6>
+                <ul class="space-y-4">
+                    <li><a href="#" class="text-on-surface-variant text-[1rem] font-body hover:text-primary transition-colors">Courses Offered</a></li>
+                    <li><a href="#" class="text-on-surface-variant text-[1rem] font-body hover:text-primary transition-colors">Admissions</a></li>
+                    <li><a href="#" class="text-on-surface-variant text-[1rem] font-body hover:text-primary transition-colors">Campus Life</a></li>
+                    <li><a href="#" class="text-on-surface-variant text-[1rem] font-body hover:text-primary transition-colors">FAQ</a></li>
+                </ul>
+            </div>
+            <!-- Social Column -->
+            <div>
+                <h6 class="font-headline font-bold text-on-surface mb-6">Connect</h6>
+                <div class="flex gap-4">
+                    <a href="#" class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary-container hover:text-white transition-all shadow-ambient border border-outline-variant/15">
+                        <span class="material-symbols-outlined text-[1.25rem]">public</span>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary-container hover:text-white transition-all shadow-ambient border border-outline-variant/15">
+                        <span class="material-symbols-outlined text-[1.25rem]">share</span>
+                    </a>
+                    <a href="#" class="w-12 h-12 rounded-2xl bg-surface-container-lowest flex items-center justify-center text-primary hover:bg-primary-container hover:text-white transition-all shadow-ambient border border-outline-variant/15">
+                        <span class="material-symbols-outlined text-[1.25rem]">alternate_email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-outline-variant/15 text-center">
+            <p class="font-label text-[0.75rem] text-on-surface-variant uppercase tracking-[0.1em]">
+                © 2024 Kakoba College of Computer and Vocational Studies. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Simple Scroll Reveal Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.fade-in-section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
